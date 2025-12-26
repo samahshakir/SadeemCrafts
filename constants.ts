@@ -1,7 +1,7 @@
-
 import { Translations } from './types';
 
-export const TRANSLATIONS: Record<'en' | 'ar', Translations & { reviews: { name: string, role: string, text: string, avatar: string }[], tech: string[] }> = {
+/** Fix: Simplify the TRANSLATIONS type to just Translations now that the interface is complete */
+export const TRANSLATIONS: Record<'en' | 'ar', Translations> = {
   en: {
     companyName: 'Sadeem.',
     nav: {
@@ -96,14 +96,14 @@ export const TRANSLATIONS: Record<'en' | 'ar', Translations & { reviews: { name:
       { name: 'Noura Al-Qasim', role: 'VP, Digital Transformation', text: 'The liquid glass UI they developed for our control centers became the industry standard overnight.', avatar: 'https://i.pravatar.cc/150?u=noura' },
       { name: 'Eng. Omar Bakri', role: 'Head of NEOM Software', text: 'Engineering precision combined with an elite aesthetic sense. They are the architects of the new horizon.', avatar: 'https://i.pravatar.cc/150?u=omar' }
     ],
-    /** Fix: Added English AI translations */
+    /** Fix: Add AI assistant translations for English */
     ai: {
-      button: 'Voice Consultant',
-      heading: 'Sadeem Neural Link',
-      instruction: 'You are a highly technical and professional AI consultant for Sadeem, a premier software engineering studio in Riyadh, Saudi Arabia. You are speaking with potential clients interested in Vision 2030 digital transformation. Be concise, expert-level, and helpful. Use a sophisticated tone.',
-      statusActive: 'System Link Active. Speak now.',
-      statusConnecting: 'Initializing Neural Bridge...',
-      idleText: 'Establishing secure line...',
+      button: 'Voice AI Consultant',
+      heading: 'Sadeem Neural Assistant',
+      instruction: 'You are a technical consultant for Sadeem, a premium software engineering R&D studio in Riyadh. Help clients understand our expertise in Vision 2030 tech. We specialize in AI, Cloud, Spatial interfaces, Blockchain, Cyber security, IoT, and E-commerce.',
+      statusActive: 'Listening for sequence...',
+      statusConnecting: 'Establishing secure link...',
+      idleText: 'Speak to initiate the AI sequence.'
     },
   },
   ar: {
@@ -200,14 +200,14 @@ export const TRANSLATIONS: Record<'en' | 'ar', Translations & { reviews: { name:
       { name: 'نورة القاسم', role: 'نائب الرئيس، التحول الرقمي', text: 'واجهة "الزجاج السائل" التي طوروها لمراكز التحكم لدينا أصبحت المعيار الصناعي الجديد.', avatar: 'https://i.pravatar.cc/150?u=noura' },
       { name: 'م. عمر بكري', role: 'رئيس برمجيات نيوم', text: 'دقة هندسية ممزوجة بحس جمالي نخبوي. إنهم مهندسو الأفق الجديد.', avatar: 'https://i.pravatar.cc/150?u=omar' }
     ],
-    /** Fix: Added Arabic AI translations */
+    /** Fix: Add AI assistant translations for Arabic */
     ai: {
-      button: 'مستشار صوتي',
-      heading: 'سديم - الرابط العصبي',
-      instruction: 'أنت مستشار ذكاء اصطناعي تقني ومحترف للغاية لشركة سديم، وهو استوديو رائد لهندسة البرمجيات في الرياض، المملكة العربية السعودية. أنت تتحدث مع عملاء محتملين مهتمين بالتحول الرقمي لرؤية 2030. كن موجزاً، وخبيراً، ومفيداً. استخدم نبرة متطورة.',
-      statusActive: 'ارتباط النظام نشط. تحدث الآن.',
-      statusConnecting: 'جاري تهيئة الجسر العصبي...',
-      idleText: 'جاري إنشاء خط آمن...',
+      button: 'مستشار الذكاء الاصطناعي',
+      heading: 'مساعد سديم العصبي',
+      instruction: 'أنت مستشار تقني لشركة سديم، استوديو أبحاث وتطوير برمجيات متميز في الرياض. ساعد العملاء في فهم خبرتنا في تقنيات رؤية 2030. نحن متخصصون في الذكاء الاصطناعي، الحوسبة السحابية، الواجهات المكانية، البلوكشين، الأمن السيبراني، إنترنت الأشياء، والتجارة الإلكترونية.',
+      statusActive: 'جاري الاستماع للتسلسل...',
+      statusConnecting: 'إنشاء ارتباط آمن...',
+      idleText: 'تحدث لبدء تسلسل الذكاء الاصطناعي.'
     },
   },
 };

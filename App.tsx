@@ -1,9 +1,9 @@
-
 import React, { useState } from 'react';
 import Layout from './components/Layout';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ProjectDetail from './components/ProjectDetail';
+/** Fix: Import AIAssistant to enable the voice consultant feature */
 import AIAssistant from './components/AIAssistant';
 import { Language, ProjectItem } from './types';
 import { TRANSLATIONS } from './constants';
@@ -26,6 +26,9 @@ const App: React.FC = () => {
         t={t.nav} 
         companyName={t.companyName}
       />
+      
+      {/* Fix: Render AIAssistant with relevant translation strings */}
+      <AIAssistant lang={lang} t={t.ai} />
       
       {selectedProject ? (
         <ProjectDetail 
@@ -176,9 +179,6 @@ const App: React.FC = () => {
           </section>
         </main>
       )}
-
-      {/** Fix: Render AIAssistant component */}
-      <AIAssistant lang={lang} t={t.ai} />
 
       <footer className="py-16 md:py-24 px-6 border-t border-white/5 bg-black">
         <div className="container mx-auto flex flex-col md:flex-row justify-between items-start gap-12 md:gap-16">

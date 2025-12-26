@@ -1,4 +1,3 @@
-
 export type Language = 'en' | 'ar';
 
 export interface NavItem {
@@ -56,7 +55,7 @@ export interface Translations {
     social: string;
     legal: string;
   };
-  /** Fix: Added AI translation schema used in AIAssistant component */
+  /** Fix: Add ai property to Translations to resolve errors in AIAssistant */
   ai: {
     button: string;
     heading: string;
@@ -65,4 +64,7 @@ export interface Translations {
     statusConnecting: string;
     idleText: string;
   };
+  /** Fix: Move tech and reviews into Translations interface for better type safety */
+  reviews: { name: string, role: string, text: string, avatar: string }[];
+  tech: string[];
 }
